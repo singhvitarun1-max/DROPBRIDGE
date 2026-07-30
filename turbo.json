@@ -1,0 +1,49 @@
+{
+  "$schema": "https://turbo.build/schema.json",
+  "ui": "stream",
+  "globalEnv": [
+    "NODE_ENV",
+    "NEXT_PUBLIC_SIGNAL_URL",
+    "NEXT_PUBLIC_STUN_URLS",
+    "NEXT_PUBLIC_TURN_URL",
+    "NEXT_PUBLIC_TURN_USERNAME",
+    "NEXT_PUBLIC_TURN_CREDENTIAL",
+    "NEXT_PUBLIC_ENABLE_RELAY_FALLBACK",
+    "PORT",
+    "CORS_ORIGIN",
+    "ROOM_TTL_MS"
+  ],
+  "tasks": {
+    "build": {
+      "dependsOn": ["^build"],
+      "outputs": ["dist/**", ".next/**", "!.next/cache/**"]
+    },
+    "dev": {
+      "dependsOn": ["^build"],
+      "cache": false,
+      "persistent": true
+    },
+    "start": {
+      "dependsOn": ["build"],
+      "cache": false,
+      "persistent": true
+    },
+    "lint": {
+      "dependsOn": ["^build"]
+    },
+    "typecheck": {
+      "dependsOn": ["^build"]
+    },
+    "test": {
+      "dependsOn": ["^build"],
+      "outputs": ["coverage/**"]
+    },
+    "test:watch": {
+      "cache": false,
+      "persistent": true
+    },
+    "clean": {
+      "cache": false
+    }
+  }
+}

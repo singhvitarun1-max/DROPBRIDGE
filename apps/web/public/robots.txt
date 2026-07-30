@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+# Pairing links are single-use and expire in minutes; there is nothing here to
+# index and a crawler hitting one would only burn a code.
+Disallow: /share?code=

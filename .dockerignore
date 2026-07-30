@@ -1,0 +1,17 @@
+**/node_modules
+**/.next
+**/dist
+**/.turbo
+**/coverage
+**/test-results
+**/playwright-report
+.git
+.github
+**/.env
+**/.env.local
+**/*.log
+docs
+tests
+**/Dockerfile
+.dockerignore
+README.md

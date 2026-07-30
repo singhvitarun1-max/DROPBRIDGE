@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "dropbridge-web",
+      "runtimeExecutable": "pnpm",
+      "runtimeArgs": ["--filter", "@dropbridge/web", "dev"],
+      "port": 3000
+    },
+    {
+      "name": "dropbridge-signal",
+      "runtimeExecutable": "pnpm",
+      "runtimeArgs": ["--filter", "@dropbridge/signal", "dev"],
+      "port": 4000
+    }
+  ]
+}
